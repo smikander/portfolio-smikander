@@ -7,23 +7,23 @@ const personalProjects = [
   {
     id: 'auroraWatch',
     technologies: 'Next.js · React · JavaScript · REST API · Vitest',
-    github: null,
+    github: 'https://github.com/smikander/aurora-watch-2.0',
   },
   {
     id: 'learningWatch',
     technologies: 'Python · Flask · LM Studio · REST API · RSS · pytest',
-    github: null,
+    github: 'https://github.com/smikander/technology-learning-watch',
   },
   {
     id: 'voikko',
     technologies: 'Python · Flask · Voikko · JavaScript · HTML · CSS',
-    github: null,
+    github: 'https://github.com/smikander/voikko-oikoluku',
   },
   {
     id: 'login',
     technologies: 'React · Node.js · Express · MySQL · REST API',
     github: 'https://github.com/smikander/login-project',
-  },
+  }
 ];
 
 const Projects = () => {

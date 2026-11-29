@@ -26,7 +26,7 @@
 .sudoku-frame-container iframe {
   display: block;
   width: 100%;
-  height: 950px;
+  height: 1100px;
   border: none;
   border-radius: 10px;
   background: #211b2b;
@@ -43,7 +43,30 @@
 .sudoku-external-link:hover {
   text-decoration: underline;
 }
+.sudoku-description {
+    max-width: 800px;
+    margin: 0 auto 1rem;
+    line-height: 1.6;
+}
 
+.sudoku-technologies {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.sudoku-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem 2rem;
+    margin-top: 1.5rem;
+}
+
+.sudoku-links .sudoku-external-link {
+    margin: 0;
+}
 @media (max-width: 600px) {
   .sudoku-demo {
     padding: 2rem 0.75rem;

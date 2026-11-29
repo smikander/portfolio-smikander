@@ -7,60 +7,107 @@
         "contact": "Yhteystiedot"
     },
     "hero": {
-        "title": "Frontend-kehittäjä, kasvamassa kohti fullstackia",
-        "subtitle": "Minua motivoi ongelmanratkaisu ja jatkuva oppiminen",
-        "text": "Olen työskennellyt tähän mennessä pääasiassa frontend-kehityksen parissa. Minulla on viiden vuoden kokemus verkkokaupparatkaisujen kehittämisestä Adobe Commercella (Magento). Olen luonut saavutettavia ja käyttäjäystävällisiä käyttöliittymiä sekä ratkaissut monimutkaisia ongelmia niin moderneissa kuin vanhoissakin järjestelmissä. Haluan kehittää osaamistani myös backend-puolella ja kasvaa fullstack-kehittäjäksi. Minulla on kokemusta koko ohjelmistokehityksen elinkaaresta, mukaan lukien julkaisu- ja käyttöönottoprosessit."
+        "title": "Ohjelmistokehittäjä",
+        "subtitle": "Monipuolinen ohjelmistokehittäjä, jota motivoi uuden oppiminen ja osaamisen jatkuva kehittäminen.",
+        "text": "Olen monipuolinen, uuden oppimiseen ja kehittämiseen suuntautunut ohjelmistokehittäjä. Minulla on viiden vuoden kokemus verkkokaupparatkaisujen kehittämisestä Adobe Commerce (Magento) -alustalla, erityisesti frontend-kehityksen parissa. Osaamiseeni kuuluvat saavutettavien ja käyttäjäystävällisten käyttöliittymien kehittäminen, integraatiot, tekniset selvitykset sekä asiakaskohtaiset ratkaisut. Minulla on kokemusta ohjelmistokehityksen koko elinkaaresta kehitystyöstä julkaisuun ja ylläpitoon. Laajennan aktiivisesti osaamistani backend-kehityksen, automaation ja tekoälyn hyödyntämisen parissa. Minulle on tärkeää jatkuva oppiminen, laadukas toteutus ja asiakkaalle tuotettava arvo."
     },
     "skills": {
-        "title": "Taidot",
-        "Frontend": "Frontend",
-        "JavaScript": "JavaScript",
-        "CSS / LESS": "CSS / LESS",
-        "Responsive & accessible UI development": "Responsiivinen ja saavutettava käyttöliittymäkehitys",
-        "Modern & legacy frontend systems": "Modernit ja vanhat frontend-järjestelmät",
-        "Backend (Growing)": "Backend (kehittymässä)",
-        "PHP (Magento backend)": "PHP (Magento backend)",
-        "Ecommerce": "Verkkokauppa",
-        "Adobe Commerce (Magento)": "Adobe Commerce (Magento)",
-        "Node.js (learning & projects)": "Node.js (opiskelu & projektit)",
-        "SQL (basics)": "SQL (perusteet)",
-        "C++ (basics)": "C++ (perusteet)",
-        "Java (basics)": "Java (perusteet)",
-        "Custom theme development": "Räätälöity teemakehitys",
-        "SEO improvements": "SEO-parannukset",
-        "Accessibility enhancements": "Saavutettavuusparannukset",
-        "Frameworks": "Frameworkit",
-        "React (learning & projects)": "React (opiskelu & projektit)",
-        "Angular (basics)": "Angular (perusteet)",
-        "Magento frontend framework (Knockout.js)": "Magento frontend framework (Knockout.js)",
-        "Release & Deployment": "Julkaisu & käyttöönotto",
-        "Managing releases for Adobe Commerce (Magento) in production and staging environments": "Adobe Commerce (Magento) -julkaisujen hallinta tuotanto- ja staging-ympäristöissä",
-        "Tools": "Työkalut",
-        "Git / GitHub": "Git / GitHub",
-        "Docker": "Docker",
-        "Jira": "Jira",
-        "Confluence": "Confluence",
-        "AI tools": "AI-työkalut",
-        "Power Skills": "Metataidot",
-        "Persistence and continuous learning": "Sinnikkyys ja jatkuva oppiminen",
-        "Teamwork": "Tiimityö",
-        "Problem-solving": "Ongelmanratkaisu",
-        "Resilience": "Resilienssi",
-        "Adaptability": "Sopeutumiskyky",
-        "Creativity": "Luovuus",
-        "Empathy": "Empatia",
-        "Curiosity": "Uteliaisuus",
-        "Other Skills": "Muut taidot",
-        "Agile Development": "Agile-kehitysmenetelmät",
-        "Debugging": "Debuggaus",
-        "Cross-browser Compatibility": "Selainten yhteensopivuus",
-        "Performance Optimization": "Suorituskyvyn optimointi",
-        "Accessibility (WCAG)": "Saavutettavuus (WCAG)",
-        "Languages": "Kielet",
-        "Finnish (native)": "Suomi (äidinkieli)",
-        "English (fluent)": "Englanti (sujuva)",
-        "Swedish (intermediate)": "Ruotsi (keskitaso)",
-        "Spanish (basic)": "Espanja (perusteet)"
+        "title": "Osaaminen",
+        "frontend": {
+            "title": "Frontend-kehitys",
+            "items": [
+                "JavaScript, HTML, CSS / LESS",
+                "React",
+                "Next.js",
+                "TypeScript ja Tailwind CSS (opiskelen)",
+                "Responsiivinen käyttöliittymäkehitys",
+                "jQuery ja Knockout.js"
+            ]
+        },
+        "backend": {
+            "title": "Backend ja integraatiot",
+            "items": [
+                "Python ja Flask",
+                "Node.js",
+                "PHP (Adobe Commerce)",
+                "REST-rajapinnat ja datankäsittely",
+                "SQL (perusteet)"
+            ]
+        },
+        "ecommerce": {
+            "title": "Verkkokauppakehitys",
+            "items": [
+                "Adobe Commerce (Magento)",
+                "Teemojen ja toiminnallisuuksien kehittäminen",
+                "Kolmannen osapuolen integraatiot",
+                "Asiakaskohtaiset ratkaisut",
+                "Hakukoneoptimointi"
+            ]
+        },
+        "quality": {
+            "title": "Testaus ja laatu",
+            "items": [
+                "Vitest ja pytest",
+                "React Testing Library",
+                "Virheiden selvittäminen",
+                "Saavutettavuus (WCAG)",
+                "Suorituskyvyn optimointi",
+                "Selainyhteensopivuus"
+            ]
+        },
+        "aiAutomation": {
+            "title": "Tekoäly ja automaatio",
+            "items": [
+                "Paikalliset kielimallit",
+                "LM Studio",
+                "Tekoälyavusteinen ohjelmistokehitys",
+                "Kehotteiden suunnittelu",
+                "Automaatio Pythonilla",
+                "Ajastetut työnkulut"
+            ]
+        },
+        "toolsDeployment": {
+            "title": "Työkalut ja julkaisut",
+            "items": [
+                "Git / GitHub",
+                "Docker",
+                "Postman",
+                "Jira ja Confluence",
+                "Julkaisujen hallinta",
+                "Testaus- ja tuotantoympäristöt"
+            ]
+        },
+        "strengths": {
+            "title": "Ammatilliset vahvuudet",
+            "items": [
+                "Jatkuva oppiminen",
+                "Uteliaisuus ja luovuus",
+                "Sinnikkyys",
+                "Rauhallinen ja perusteellinen työskentely",
+                "Sopeutumiskyky",
+                "Laatutietoisuus",
+                "Empatia"
+            ]
+        },
+        "collaboration": {
+            "title": "Yhteistyö ja työskentelytavat",
+            "items": [
+                "Ketterä kehitys (Scrum / Kanban)",
+                "Tiimityöskentely",
+                "Asiakasyhteistyö",
+                "Kansainväliset tiimit",
+                "Asiakaslähtöinen kehittäminen"
+            ]
+        },
+        "languages": {
+            "title": "Kielitaito",
+            "items": [
+                "Suomi (äidinkieli)",
+                "Englanti (sujuva)",
+                "Ruotsi (keskitaso)",
+                "Espanja (perusteet)"
+            ]
+        }
     },
     "projects": {
         "title": "Projektit",
@@ -87,12 +134,15 @@
         "login": {
             "title": "Login Project – Node.js",
             "description": "Reactilla ja Node.js:llä toteutettu kirjautumissovellus, joka sisältää käyttäjien rekisteröitymisen, kirjautumisen ja salasanan palautustoiminnon. Backend on rakennettu Expressillä ja MySQL-tietokannalla. Käyttäjien tunnistuksessa hyödynnetään JWT-tunnisteita ja salasanat tallennetaan bcrypt-tiivisteinä."
-        },
-        "sudoku": {
-            "title": "Pelaa Sudokua",
-            "description": "Interaktiivinen Sudoku-peli, jossa on kaksi ruudukkokokoa, kolme vaikeustasoa ja ajanotto. Sovellus generoi uusia pulmia algoritmisesti ja varmistaa, että jokaisella pulmalla on yksikäsitteinen ratkaisu.",
-            "intro": "Pidä pieni tauko ja kokeile kehittämääni Sudoku-peliä!"
         }
+    },
+    "sudoku": {
+        "title": "Sudoku – interaktiivinen pelidemo",
+        "description": "Reactilla toteutettu Sudoku-peli, joka generoi uusia pelilautoja eri vaikeustasoilla. Pelin algoritmi varmistaa jokaisen tehtävän yksikäsitteisen ratkaisun. Pelilogiikkaa, validointia ja ratkaisualgoritmia on testattu automaattisilla testeillä.",
+        "demoIntro": "Kokeile peliä suoraan tässä!",
+        "iframeTitle": "Interaktiivinen Sudoku-peli",
+        "openGame": "Avaa peli uudessa välilehdessä",
+        "github": "Lähdekoodi GitHubissa"
     },
     "education": {
         "title": "Koulutus",
@@ -111,7 +161,7 @@
     },
     "references": {
         "title": "Suosittelijat",
-        "Recommendations": "Suosittelijoiden yhteystiedot pyynnöstä."
+        "Recommendations": "Annan mielelläni suosittelijoideni yhteystiedot pyydettäessä."
     },
     "contact": {
         "title": "Ota yhteyttä"
