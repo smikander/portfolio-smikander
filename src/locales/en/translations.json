@@ -7,78 +7,143 @@
         "contact": "Contact"
     },
     "hero": {
-        "title": "Frontend-focused developer evolving into fullstack",
-        "subtitle": "I'm motivated by problem-solving and continuous learning",
-        "text": "I’m a frontend-focused developer with 5 years of experience building ecommerce solutions with Adobe Commerce (Magento). I enjoy creating accessible, user-friendly interfaces and solving complex problems in both modern and legacy systems. I'd like to gain more backend experience and become a fullstack developer. Experienced in working across the development lifecycle, including release and deployment processes."
+        "title": "Software Developer",
+        "subtitle": "A versatile software developer motivated by learning new technologies and continuously developing my skills.",
+        "text": "I’m a versatile software developer driven by curiosity, continuous learning and improvement. I have five years of experience developing ecommerce solutions with Adobe Commerce (Magento), with a strong background in frontend development. My experience includes developing accessible and user-friendly interfaces, integrations, technical investigations and customer-specific solutions. I have worked across the software development lifecycle, from development to release and maintenance. I’m actively expanding my skills in backend development, automation and the practical use of AI. Continuous learning, quality and delivering value to customers are important to me."
     },
     "skills": {
         "title": "Skills",
-        "Frontend": "Frontend",
-        "JavaScript": "JavaScript",
-        "CSS / LESS": "CSS / LESS",
-        "Responsive & accessible UI development": "Responsive & accessible UI development",
-        "Modern & legacy frontend systems": "Modern & legacy frontend systems",
-        "Backend (Growing)": "Backend (Growing)",
-        "Ecommerce": "Ecommerce",
-        "Adobe Commerce (Magento)": "Adobe Commerce (Magento)",
-        "Node.js (learning & projects)": "Node.js (learning & projects)",
-        "PHP (Magento backend)": "PHP (Magento backend)",
-        "SQL (basics)": "SQL (basics)",
-        "C++ (basics)": "C++ (basics)",
-        "Java (basics)": "Java (basics)",
-        "Custom theme development": "Custom theme development",
-        "SEO improvements": "SEO improvements",
-        "Accessibility enhancements": "Accessibility enhancements",
-        "Frameworks": "Frameworks",
-        "React (learning & projects)": "React (learning & projects)",
-        "Angular (basics)": "Angular (basics)",
-        "Magento frontend framework (Knockout.js)": "Magento frontend framework (Knockout.js)",
-        "Release & Deployment": "Release & Deployment",
-        "Managing releases for Adobe Commerce (Magento) in production and staging environments": "Managing releases for Adobe Commerce (Magento) in production and staging environments",
-        "Tools": "Tools",
-        "Git / GitHub": "Git / GitHub",
-        "Docker": "Docker",
-        "Jira": "Jira",
-        "Confluence": "Confluence",
-        "Teamwork": "Teamwork",
-        "Problem-solving": "Problem-solving",
-        "Resilience": "Resilience",
-        "AI tools": "AI tools",
-        "Power Skills": "Power Skills",
-        "Adaptability": "Adaptability",
-        "Creativity": "Creativity",
-        "Empathy": "Empathy",
-        "Curiosity": "Curiosity",
-        "Persistence and continuous learning": "Persistence and continuous learning",
-        "Other Skills": "Other Skills",
-        "Agile Development": "Agile Development",
-        "Debugging": "Debugging",
-        "Cross-browser Compatibility": "Cross-browser Compatibility",
-        "Accessibility (WCAG)": "Accessibility (WCAG)",
-        "Performance Optimization": "Performance Optimization",
-        "Languages": "Languages",
-        "Finnish (native)": "Finnish (native)",
-        "English (fluent)": "English (fluent)",
-        "Swedish (intermediate)": "Swedish (intermediate)",
-        "Spanish (basic)": "Spanish (basic)"
+        "frontend": {
+            "title": "Frontend Development",
+            "items": [
+                "JavaScript, HTML, CSS / LESS",
+                "React",
+                "Next.js",
+                "TypeScript & Tailwind CSS (learning)",
+                "Responsive UI development",
+                "jQuery & Knockout.js"
+            ]
+        },
+        "backend": {
+            "title": "Backend & Integrations",
+            "items": [
+                "Python & Flask",
+                "Node.js",
+                "PHP (Adobe Commerce)",
+                "REST APIs & data processing",
+                "SQL (basics)"
+            ]
+        },
+        "ecommerce": {
+            "title": "Ecommerce",
+            "items": [
+                "Adobe Commerce (Magento)",
+                "Custom themes & features",
+                "Third-party integrations",
+                "Customer-specific solutions",
+                "SEO improvements"
+            ]
+        },
+        "quality": {
+            "title": "Testing & Quality",
+            "items": [
+                "Vitest & pytest",
+                "React Testing Library",
+                "Debugging",
+                "Accessibility (WCAG)",
+                "Performance optimization",
+                "Cross-browser compatibility"
+            ]
+        },
+        "aiAutomation": {
+            "title": "AI & Automation",
+            "items": [
+                "Local language models",
+                "LM Studio",
+                "AI-assisted development",
+                "Prompt design",
+                "Python automation",
+                "Scheduled workflows"
+            ]
+        },
+        "toolsDeployment": {
+            "title": "Tools & Deployment",
+            "items": [
+                "Git / GitHub",
+                "Docker",
+                "Postman",
+                "Jira & Confluence",
+                "Release management",
+                "Staging & production environments"
+            ]
+        },
+        "strengths": {
+            "title": "Professional Strengths",
+            "items": [
+                "Continuous learning",
+                "Curiosity & creativity",
+                "Persistence",
+                "Calm & thorough approach",
+                "Adaptability",
+                "Quality-oriented mindset",
+                "Empathy"
+            ]
+        },
+        "collaboration": {
+            "title": "Collaboration & Ways of Working",
+            "items": [
+                "Agile development (Scrum / Kanban)",
+                "Teamwork",
+                "Customer collaboration",
+                "International teams",
+                "Customer-oriented development"
+            ]
+        },
+        "languages": {
+            "title": "Languages",
+            "items": [
+                "Finnish (native)",
+                "English (fluent)",
+                "Swedish (intermediate)",
+                "Spanish (basic)"
+            ]
+        }
     },
     "projects": {
         "title": "Projects",
+        "professionalTitle": "Professional Experience",
+        "personalTitle": "Personal Projects",
+        "personalIntro": "Exploring new technologies and expanding my software development skills through hands-on projects.",
         "viewCode": "View on GitHub",
         "ecommerce": {
-            "title": "Ecommerce Platform Customizations and Improvements",
-            "description": "Worked on various customizations and improvements for an ecommerce platform built with Adobe Commerce (Magento). This included optimizing performance, enhancing user experience, and implementing new features to meet business requirements."
+            "title": "Ecommerce Platform Development",
+            "description": "Five years of professional experience developing and maintaining ecommerce solutions built with Adobe Commerce (Magento). My work included frontend development, third-party integrations, customer-specific customizations, new features, accessibility improvements, performance optimization and release management."
+        },
+        "auroraWatch": {
+            "title": "Aurora Watch 2.0",
+            "description": "A web application for monitoring northern lights viewing conditions by combining geomagnetic activity, weather data and daylight conditions. Features location search, automatic data updates and browser notification settings."
+        },
+        "learningWatch": {
+            "title": "Technology & Learning Watch",
+            "description": "An automated tool for monitoring technology news and learning opportunities. The application collects articles from RSS feeds, analyzes them using a local language model and generates learning reports. Results can be explored through a web interface."
+        },
+        "voikko": {
+            "title": "Voikko – Finnish Spell Checker",
+            "description": "A browser-based Finnish spell checker powered by Voikko language technology. The application detects spelling and compound word errors and provides correction suggestions. All text processing takes place locally on the user's computer."
         },
         "login": {
             "title": "Login Project – Node.js",
             "description": "A login application built with React and Node.js, featuring user registration, authentication, and password reset functionality. The backend uses Express and MySQL, with JWT-based authentication and bcrypt password hashing."
-        },
-        "apiDataFetcher": {
-            "title": "API Data Fetcher – Python",
-            "description": "A Python command-line application that fetches and processes user data from a REST API. Includes data validation, error handling, and automated tests with pytest."
         }
     },
-
+    "sudoku": {
+        "title": "Sudoku – Interactive Game Demo",
+        "description": "A Sudoku game built with React that generates new puzzles with different difficulty levels. The algorithm ensures that each puzzle has a unique solution. Game logic, validation and the solving algorithm are covered by automated tests.",
+        "demoIntro": "Try the game directly here!",
+        "iframeTitle": "Interactive Sudoku Game",
+        "openGame": "Open game in a new tab",
+        "github": "View source code on GitHub"
+    },
     "education": {
         "title": "Education",
         "South-Eastern Finland University of Applied Sciences": "South-Eastern Finland University of Applied Sciences",
@@ -96,7 +161,7 @@
     },
     "references": {
         "title": "References",
-        "Recommendations": "Contact info on a request."
+        "Recommendations": "I’m happy to provide references upon request."
     },
     "contact": {
         "title": "Contact"

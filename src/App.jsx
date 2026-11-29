@@ -6,6 +6,7 @@ import Skills from './components/Skills/Skills';
 import Projects from './components/Projects/Projects';
 import Education from './components/Education/Education';
 import References from './components/References/References';
+import SudokuDemo from './components/sudokuDemo';
 
 
 function App() {
@@ -16,6 +17,7 @@ function App() {
       <Hero />
       <Skills />
       <Projects />
+      <SudokuDemo />
       <Education />
       <References />
       <Contact />
