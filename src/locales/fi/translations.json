@@ -64,21 +64,36 @@
     },
     "projects": {
         "title": "Projektit",
+        "professionalTitle": "Ammatillinen kokemus",
+        "personalTitle": "Omat projektit",
+        "personalIntro": "Tutustun uusiin teknologioihin ja laajennan ohjelmistokehitysosaamistani käytännön projektien kautta.",
         "viewCode": "Näytä GitHubissa",
         "ecommerce": {
-            "title": "Verkkokauppa-alustan räätälöinnit ja parannukset",
-            "description": "Työskentelin erilaisissa räätälöinneissä ja parannuksissa Adobe Commerce (Magento) -pohjaiselle verkkokauppa-alustalle. Tämä sisälsi suorituskyvyn optimointia, käyttäjäkokemuksen parantamista ja uusien ominaisuuksien toteuttamista liiketoiminnan vaatimusten täyttämiseksi."
+            "title": "Verkkokauppa-alustan kehittäminen",
+            "description": "Viiden vuoden ammatillinen kokemus Adobe Commerce (Magento) -pohjaisten verkkokaupparatkaisujen kehittämisestä ja ylläpidosta. Työtehtäviini kuuluivat frontend-kehitys, kolmansien osapuolten integraatiot, asiakaskohtaiset räätälöinnit, uusien ominaisuuksien toteuttaminen, saavutettavuuden ja suorituskyvyn parantaminen sekä julkaisujen hallinta."
+        },
+        "auroraWatch": {
+            "title": "Aurora Watch 2.0",
+            "description": "Revontulien havainto-olosuhteiden seurantaan kehitetty verkkosovellus, joka yhdistää geomagneettisen aktiivisuuden, säätiedot ja valoisuusolosuhteet. Sovellus sisältää paikkakuntahaun, automaattisen tietojen päivityksen ja selainilmoitusten asetukset."
+        },
+        "learningWatch": {
+            "title": "Technology & Learning Watch",
+            "description": "Automatisoitu teknologiauutisten ja oppimismahdollisuuksien seurantatyökalu. Sovellus kerää artikkeleita RSS-syötteistä, analysoi niitä paikallisella kielimallilla ja muodostaa oppimisraportteja. Tuloksia voi tarkastella selainkäyttöliittymässä."
+        },
+        "voikko": {
+            "title": "Voikko – Oikolukutyökalu",
+            "description": "Selainpohjainen suomen kielen oikolukutyökalu, joka hyödyntää Voikko-kieliteknologiaa. Sovellus tunnistaa kirjoitus- ja yhdyssanavirheitä sekä tarjoaa korjausehdotuksia. Kaikki tekstin käsittely tapahtuu paikallisesti käyttäjän omalla koneella."
         },
         "login": {
             "title": "Login Project – Node.js",
             "description": "Reactilla ja Node.js:llä toteutettu kirjautumissovellus, joka sisältää käyttäjien rekisteröitymisen, kirjautumisen ja salasanan palautustoiminnon. Backend on rakennettu Expressillä ja MySQL-tietokannalla. Käyttäjien tunnistuksessa hyödynnetään JWT-tunnisteita ja salasanat tallennetaan bcrypt-tiivisteinä."
         },
-        "apiDataFetcher": {
-            "title": "API Data Fetcher – Python",
-            "description": "Pythonilla toteutettu komentorivisovellus, joka hakee ja käsittelee käyttäjätietoja REST API -rajapinnasta. Sisältää tietojen validointia, virheenkäsittelyä ja automaattisia testejä pytestillä."
+        "sudoku": {
+            "title": "Pelaa Sudokua",
+            "description": "Interaktiivinen Sudoku-peli, jossa on kaksi ruudukkokokoa, kolme vaikeustasoa ja ajanotto. Sovellus generoi uusia pulmia algoritmisesti ja varmistaa, että jokaisella pulmalla on yksikäsitteinen ratkaisu.",
+            "intro": "Pidä pieni tauko ja kokeile kehittämääni Sudoku-peliä!"
         }
     },
-
     "education": {
         "title": "Koulutus",
         "South-Eastern Finland University of Applied Sciences": "Kaakkois-Suomen ammattikorkeakoulu",

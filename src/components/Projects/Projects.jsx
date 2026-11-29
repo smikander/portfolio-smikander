@@ -3,63 +3,94 @@ import React from 'react';
 import './Projects.css';
 import { useTranslation } from 'react-i18next';
 
+const personalProjects = [
+  {
+    id: 'auroraWatch',
+    technologies: 'Next.js · React · JavaScript · REST API · Vitest',
+    github: null,
+  },
+  {
+    id: 'learningWatch',
+    technologies: 'Python · Flask · LM Studio · REST API · RSS · pytest',
+    github: null,
+  },
+  {
+    id: 'voikko',
+    technologies: 'Python · Flask · Voikko · JavaScript · HTML · CSS',
+    github: null,
+  },
+  {
+    id: 'login',
+    technologies: 'React · Node.js · Express · MySQL · REST API',
+    github: 'https://github.com/smikander/login-project',
+  },
+];
+
 const Projects = () => {
   const { t } = useTranslation();
 
   return (
     <section id="projects" className="projects">
-      <h2 className="projects-title">{t('projects.title')}</h2>
 
-      <div className="projects-grid">
-        <div className="project-card">
+      <div className="professional-experience">
+        <h2 className="projects-title">
+          {t('projects.professionalTitle')}
+        </h2>
+
+        <article className="project-card professional-card">
           <h3 className="project-title">
             {t('projects.ecommerce.title')}
           </h3>
+
           <p className="project-description">
             {t('projects.ecommerce.description')}
           </p>
-        </div>
 
-        <div className="project-card">
-          <h3 className="project-title">
-            {t('projects.login.title')}
-          </h3>
-          <p className="project-description">
-            {t('projects.login.description')}
-          </p>
           <p className="project-technologies">
-            Node.js · MySQL · REST API
+            Adobe Commerce · JavaScript · PHP · HTML · CSS/LESS
           </p>
-          <a
-            href="https://github.com/smikander/login-project"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-link"
-          >
-            {t('projects.viewCode')}
-          </a>
-        </div>
+        </article>
+      </div>
 
-        <div className="project-card">
-          <h3 className="project-title">
-            {t('projects.apiDataFetcher.title')}
-          </h3>
-          <p className="project-description">
-            {t('projects.apiDataFetcher.description')}
-          </p>
-          <p className="project-technologies">
-            Python · Requests · pytest · REST API
-          </p>
-          <a
-            href="https://github.com/smikander/api-data-fetcher"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-link"
-          >
-            {t('projects.viewCode')}
-          </a>
+      <div className="personal-projects">
+        <h2 className="projects-title">
+          {t('projects.personalTitle')}
+        </h2>
+
+        <p className="projects-intro">
+          {t('projects.personalIntro')}
+        </p>
+
+        <div className="projects-grid">
+          {personalProjects.map((project) => (
+            <article className="project-card" key={project.id}>
+              <h3 className="project-title">
+                {t(`projects.${project.id}.title`)}
+              </h3>
+
+              <p className="project-description">
+                {t(`projects.${project.id}.description`)}
+              </p>
+
+              <p className="project-technologies">
+                {project.technologies}
+              </p>
+
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-link"
+                >
+                  {t('projects.viewCode')}
+                </a>
+              )}
+            </article>
+          ))}
         </div>
       </div>
+
     </section>
   );
 };

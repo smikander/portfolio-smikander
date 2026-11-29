@@ -64,21 +64,36 @@
     },
     "projects": {
         "title": "Projects",
+        "professionalTitle": "Professional Experience",
+        "personalTitle": "Personal Projects",
+        "personalIntro": "Exploring new technologies and expanding my software development skills through hands-on projects.",
         "viewCode": "View on GitHub",
         "ecommerce": {
-            "title": "Ecommerce Platform Customizations and Improvements",
-            "description": "Worked on various customizations and improvements for an ecommerce platform built with Adobe Commerce (Magento). This included optimizing performance, enhancing user experience, and implementing new features to meet business requirements."
+            "title": "Ecommerce Platform Development",
+            "description": "Five years of professional experience developing and maintaining ecommerce solutions built with Adobe Commerce (Magento). My work included frontend development, third-party integrations, customer-specific customizations, new features, accessibility improvements, performance optimization and release management."
+        },
+        "auroraWatch": {
+            "title": "Aurora Watch 2.0",
+            "description": "A web application for monitoring northern lights viewing conditions by combining geomagnetic activity, weather data and daylight conditions. Features location search, automatic data updates and browser notification settings."
+        },
+        "learningWatch": {
+            "title": "Technology & Learning Watch",
+            "description": "An automated tool for monitoring technology news and learning opportunities. The application collects articles from RSS feeds, analyzes them using a local language model and generates learning reports. Results can be explored through a web interface."
+        },
+        "voikko": {
+            "title": "Voikko – Finnish Spell Checker",
+            "description": "A browser-based Finnish spell checker powered by Voikko language technology. The application detects spelling and compound word errors and provides correction suggestions. All text processing takes place locally on the user's computer."
         },
         "login": {
             "title": "Login Project – Node.js",
             "description": "A login application built with React and Node.js, featuring user registration, authentication, and password reset functionality. The backend uses Express and MySQL, with JWT-based authentication and bcrypt password hashing."
         },
-        "apiDataFetcher": {
-            "title": "API Data Fetcher – Python",
-            "description": "A Python command-line application that fetches and processes user data from a REST API. Includes data validation, error handling, and automated tests with pytest."
+        "sudoku": {
+            "title": "Play Sudoku",
+            "description": "An interactive Sudoku game featuring two grid sizes, three difficulty levels and a timer. The application generates puzzles algorithmically and ensures that each puzzle has a unique solution.",
+            "intro": "Take a break and try my Sudoku game directly here!"
         }
     },
-
     "education": {
         "title": "Education",
         "South-Eastern Finland University of Applied Sciences": "South-Eastern Finland University of Applied Sciences",
