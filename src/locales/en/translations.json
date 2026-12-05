@@ -1,10 +1,16 @@
 {
+    "theme": {
+        "label": "Color theme",
+        "violet": "Violet theme",
+        "petrol": "Petrol theme"
+    },
     "navbar": {
         "hero": "About Me",
         "skills": "Skills",
         "projects": "Projects",
         "education": "Education",
-        "contact": "Contact"
+        "contact": "Contact",
+        "toggleMenu": "Toggle navigation menu"
     },
     "hero": {
         "title": "Software Developer",
@@ -134,7 +140,12 @@
         "login": {
             "title": "Login Project – Node.js",
             "description": "A login application built with React and Node.js, featuring user registration, authentication, and password reset functionality. The backend uses Express and MySQL, with JWT-based authentication and bcrypt password hashing."
-        }
+        },
+        "componentLibrary": {
+            "title": "UI Component Library",
+            "description": "A reusable library of 21 UI components featuring an interactive component gallery, three color themes and 524 automated tests. Through this project, I strengthened my skills in TypeScript, Tailwind CSS, accessibility and component testing, and implemented an automated CI/CD deployment pipeline."
+        },
+        "viewDemo": "Live demo"
     },
     "sudoku": {
         "title": "Sudoku – Interactive Game Demo",

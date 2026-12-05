@@ -5,6 +5,7 @@
     padding: 2rem;
     max-height: 65px;
     position: relative;
+    gap: 1.5rem;
 }
 
 .navbar-name {
@@ -16,6 +17,8 @@
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .navbar-links {
@@ -29,6 +32,7 @@
     margin: 0;
     color: var(--color-secondary);
     font-size: 1.1rem;
+    white-space: nowrap;
     transition: color 0.3s ease;
 }
 
@@ -50,6 +54,33 @@
     transition: all 0.3s ease;
 }
 
+.navbar-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+@media (min-width: 1401px) {
+    .navbar {
+        padding-inline: 1.5rem;
+    }
+
+    .navbar-name {
+        font-size: 1.7rem;
+    }
+
+    .navbar-links {
+        gap: 0.8rem;
+    }
+
+    .navbar-links a {
+        font-size: 1rem;
+    }
+
+    .navbar-controls {
+        gap: 12px;
+        flex-shrink: 0;
+    }
+}
 @media (max-width: 1400px) {
     .navbar-links {
         display: none;
@@ -90,6 +121,16 @@
 
         position: static;
         flex-shrink: 0;
+    }
+
+    .navbar-controls {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 12px;
+        margin-top: 8px;
+        border-top: 1px solid var(--border);
     }
 }
 

@@ -1,0 +1,42 @@
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.theme-option {
+    width: 26px;
+    height: 26px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.theme-violet {
+    background-color: #77618d;
+}
+
+.theme-petrol {
+    background-color: #498f8e;
+}
+
+.theme-option[aria-pressed="true"] {
+    border-color: var(--color-accent);
+}
+
+.theme-option:hover {
+    transform: scale(1.1);
+}
+
+.theme-option:focus-visible {
+    outline: 2px solid var(--color-text);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .theme-option {
+        transition: none;
+    }
+}

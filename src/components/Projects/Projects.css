@@ -104,6 +104,14 @@
   border-radius: 2px;
 }
 
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+}
+
 /* Responsive layout */
 
 @media (max-width: 768px) {

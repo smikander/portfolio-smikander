@@ -1,43 +1,63 @@
-import React, { use } from 'react';
+import React, { useEffect, useState } from 'react';
 import './Navbar.css';
-import '../../i18n'; // Import i18n configuration
+import '../../i18n';
 import { useTranslation } from 'react-i18next';
-import { useEffect } from 'react';
 import LanguageSwitcher from '../Languageswitcher/Languageswitcher';
-import { useState } from 'react';
+import ThemeSwitcher from '../ThemeSwitcher/ThemeSwitcher';
 
 const Navbar = () => {
-  const { t, i18n } = useTranslation();
-  const [isOpen, setIsOpen] = useState(false);
+    const { t } = useTranslation();
+    const [isOpen, setIsOpen] = useState(false);
 
-  useEffect(() => {
-    i18n.changeLanguage(navigator.language); // Change to desired language
-  }, []);
+    useEffect(() => {
+        const handleOutsideClick = (event) => {
+            if (!event.target.closest('.navbar')) {
+                setIsOpen(false);
+            }
+        };
 
-//console.log('Current language:', i18n.language); // Debugging log
-  const closeMenu = () => {
-    setIsOpen(false);
-  };
-  document.addEventListener('mousedown', (event) => {
-    if (!event.target.closest('.navbar')) {
-      closeMenu();
-    }
-  });
-  return (
-    <nav className="navbar">
-      <span className="navbar-name">Sari Mikander</span>
-      <button className="navbar-toggle" onClick={() => setIsOpen(!isOpen)}>
-        ☰
-      </button>
-      <div className={`navbar-links ${isOpen ? 'open' : ''}`}  >
-        <a href="#hero">{t('navbar.hero')}</a>
-        <a href="#skills">{t('navbar.skills')}</a>
-        <a href="#projects">{t('navbar.projects')}</a>
-        <a href="#education">{t('navbar.education')}</a>
-        <a href="#contact">{t('navbar.contact')}</a>
-        <LanguageSwitcher />
-      </div>
-    </nav>
-  );
+        document.addEventListener('mousedown', handleOutsideClick);
+
+        return () => {
+            document.removeEventListener(
+                'mousedown',
+                handleOutsideClick
+            );
+        };
+    }, []);
+
+    return (
+        <nav className="navbar">
+            <span className="navbar-name">Sari Mikander</span>
+
+            <button
+                type="button"
+                className="navbar-toggle"
+                aria-expanded={isOpen}
+                aria-controls="navbar-links"
+                aria-label={t('navbar.toggleMenu')}
+                onClick={() => setIsOpen(!isOpen)}
+            >
+                ☰
+            </button>
+
+            <div
+                id="navbar-links"
+                className={`navbar-links ${isOpen ? 'open' : ''}`}
+            >
+                <a href="#hero">{t('navbar.hero')}</a>
+                <a href="#skills">{t('navbar.skills')}</a>
+                <a href="#projects">{t('navbar.projects')}</a>
+                <a href="#education">{t('navbar.education')}</a>
+                <a href="#contact">{t('navbar.contact')}</a>
+
+                <div className="navbar-controls">
+                    <LanguageSwitcher />
+                    <ThemeSwitcher />
+                </div>
+            </div>
+        </nav>
+    );
 };
+
 export default Navbar;

@@ -11,7 +11,7 @@
   --text: var(--color-text);
   --text-h: var(--color-text);
   --bg: var(--color-background);
-  --border: #55436d;
+  --border: var(--color-primary);
   --code-bg: var(--color-surface);
   --accent: var(--color-accent);
   --accent-bg: rgba(192, 156, 96, 0.12);
@@ -42,6 +42,16 @@
   }
 }
 
+:root[data-theme="petrol"] {
+  --color-background: #142628;
+  --color-surface: #1d383a;
+  --color-primary: #2e6264;
+  --color-secondary: #a4d0ce;
+  --color-accent: #c09c60;
+  --color-text: #eff7f6;
+
+  --border: var(--color-primary);
+}
 
 body {
   margin: 0;

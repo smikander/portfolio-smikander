@@ -5,6 +5,12 @@ import { useTranslation } from 'react-i18next';
 
 const personalProjects = [
   {
+    id: 'componentLibrary',
+    technologies: 'React · TypeScript · Tailwind CSS · Vite · Vitest · GitHub Actions',
+    github: 'https://github.com/smikander/ui-component-library',
+    demo: 'https://smikander.github.io/ui-component-library/',
+  },
+  {
     id: 'auroraWatch',
     technologies: 'Next.js · React · JavaScript · REST API · Vitest',
     github: 'https://github.com/smikander/aurora-watch-2.0',
@@ -76,16 +82,29 @@ const Projects = () => {
                 {project.technologies}
               </p>
 
-              {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="project-link"
-                >
-                  {t('projects.viewCode')}
-                </a>
-              )}
+              <div className="project-links">
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                  >
+                    {t('projects.viewCode')}
+                  </a>
+                )}
+
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="project-link"
+                  >
+                    {t('projects.viewDemo')}
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>
